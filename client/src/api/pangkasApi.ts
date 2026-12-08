@@ -5,6 +5,8 @@ import type {
   SlotAvailability,
 } from '../types.ts';
 
+// mbah gentak
+
 export interface CreateBookingPayload {
   customerName: string;
   customerPhone: string;
